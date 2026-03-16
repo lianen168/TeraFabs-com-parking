@@ -3,29 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TeraFabs.com | The Network of Trillion-Scale Fabrication</title>
-    <meta name="description" content="Premium .com Domain Asset for Next-Generation Manufacturing & AI Systems. TeraFabs.com: The Standard for Distributed Industrial Intelligence.">
+    <title>TeraFabs.com | The Foundry for Machine Intelligence</title>
+    <meta name="description" content="TeraFabs.com is the definitive premium domain for next-generation AI infrastructure, neural foundries, and tera-scale algorithmic generation.">
     
-    <!-- 引入 Rajdhani 字体以增强工业科技感 -->
+    <!-- 引入极简高级科技字体 Space Grotesk 和 Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            /* 风格重塑：深黑曜石背景 + 霓虹翠绿/电光蓝 */
-            --bg-dark: #050b0e;      /* 更深邃的蓝黑色 */
-            --bg-darker: #020405;
-            --text-primary: #f0fdf4;
-            --text-secondary: #94a3b8;
-            
-            /* 新的主题色：Emerald (制造/效率) & Indigo (智能/连接) */
-            --accent-primary: #00ffa3;  /* 霓虹翠绿 */
-            --accent-secondary: #4361ee; /* 电光靛蓝 */
-            
-            --border-color: rgba(0, 255, 163, 0.1);
-            --card-bg: rgba(5, 11, 14, 0.6);
-            --card-hover-bg: rgba(0, 255, 163, 0.03);
+            /* 极简深空黑与钛银配色 */
+            --bg-void: #030305;
+            --bg-surface: #0a0a0e;
+            --text-main: #ffffff;
+            --text-muted: #8892b0;
+            --accent-glow: rgba(226, 232, 240, 0.15);
+            --cyan-accent: #00f0ff;
         }
 
         * {
@@ -35,30 +29,18 @@
         }
 
         body {
-            background-color: var(--bg-dark);
-            color: var(--text-primary);
-            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-void);
+            color: var(--text-main);
+            font-family: 'Space Grotesk', sans-serif;
             line-height: 1.6;
             overflow-x: hidden;
             min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
-        /* 动态光效：调整为绿色/蓝色系 */
-        @keyframes text-glow {
-          0% {
-            text-shadow: 0 0 10px rgba(0, 255, 163, 0.4), 0 0 20px rgba(67, 97, 238, 0.3);
-            opacity: 1;
-          }
-          50% {
-            text-shadow: 0 0 20px rgba(0, 255, 163, 0.6), 0 0 40px rgba(67, 97, 238, 0.5);
-            opacity: 0.9;
-          }
-          100% {
-            text-shadow: 0 0 10px rgba(0, 255, 163, 0.4), 0 0 20px rgba(67, 97, 238, 0.3);
-            opacity: 1;
-          }
-        }
-
+        /* 极简粒子层，模拟星尘或神经元 */
         #particles-js {
             position: fixed;
             width: 100%;
@@ -66,375 +48,286 @@
             top: 0;
             left: 0;
             z-index: -1;
+            opacity: 0.4;
+        }
+
+        /* 顶部径向光晕 */
+        .ambient-glow {
+            position: absolute;
+            top: -20%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80vw;
+            height: 80vw;
+            background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%);
+            z-index: 0;
+            pointer-events: none;
         }
 
         .container {
-            max-width: 1400px;
+            width: 100%;
+            max-width: 1000px;
             margin: 0 auto;
-            padding: 6rem 2rem 4rem;
-        }
-
-        header {
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
             text-align: center;
-            margin-bottom: 5rem;
         }
 
-        .logo {
-            font-family: 'Rajdhani', sans-serif; /* 更改为 Rajdhani 字体 */
-            font-weight: 700;
-            font-size: clamp(3.5rem, 10vw, 7rem);
-            line-height: 1.1;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-primary) 50%, var(--accent-secondary) 100%);
+        /* 品牌与标题区 */
+        .domain-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(3rem, 8vw, 6.5rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin-bottom: 1.5rem;
+            /* 钛金属渐变文字 */
+            background: linear-gradient(180deg, #ffffff 0%, #a0aec0 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+            color: var(--cyan-accent);
             text-transform: uppercase;
-            letter-spacing: 2px;
-            animation: text-glow 4s ease-in-out infinite alternate;
-        }
-
-        .tagline {
-            font-family: 'Space Mono', monospace;
-            font-size: clamp(1rem, 2.5vw, 1.4rem);
-            color: var(--accent-primary);
-            font-weight: 400;
-            margin-top: 1rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            opacity: 0.9;
-        }
-
-        .thesis {
-            max-width: 800px;
-            margin: 0 auto 5rem;
-            text-align: center;
-            font-size: 1.2rem;
-            color: var(--text-secondary);
-            line-height: 1.8;
-            border-left: 2px solid var(--accent-secondary);
-            border-right: 2px solid var(--accent-secondary);
-            padding: 0 2rem;
-            background: linear-gradient(90deg, transparent, rgba(67, 97, 238, 0.05), transparent);
-        }
-
-        .thesis-highlight {
-            color: var(--accent-primary);
+            letter-spacing: 4px;
             font-weight: 600;
+            margin-bottom: 4rem;
         }
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 6rem;
+        /* 宣言式文案 */
+        .manifesto {
+            max-width: 800px;
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-weight: 300;
+            margin-bottom: 5rem;
         }
 
-        .card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-color);
-            padding: 2.5rem;
-            border-radius: 4px; /* 更锐利的边角 */
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            position: relative;
-            overflow: hidden;
-            backdrop-filter: blur(10px);
+        .manifesto strong {
+            color: var(--text-main);
+            font-weight: 500;
         }
 
-        .card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
+        /* 核心理念列表 (替代原有的卡片) */
+        .core-principles {
             width: 100%;
-            height: 2px;
-            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.4s ease;
+            max-width: 800px;
+            text-align: left;
+            margin-bottom: 6rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
         }
 
-        .card:hover {
-            transform: translateY(-5px);
-            background: var(--card-hover-bg);
-            border-color: var(--accent-primary);
-            box-shadow: 0 10px 30px rgba(0, 255, 163, 0.05);
-        }
-
-        .card:hover::before {
-            transform: scaleX(1);
-        }
-
-        .card-title {
-            font-family: 'Rajdhani', sans-serif;
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            color: var(--text-primary);
+        .principle-row {
             display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            text-transform: uppercase;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.3s ease;
         }
 
-        .card-icon {
-            color: var(--accent-primary);
+        .principle-row:hover {
+            background: linear-gradient(90deg, rgba(255,255,255,0.02) 0%, transparent 100%);
+            padding-left: 1rem;
+        }
+
+        .p-number {
+            font-family: 'Outfit', sans-serif;
             font-size: 1.2rem;
+            font-weight: 300;
+            color: var(--cyan-accent);
+            width: 15%;
         }
 
-        .card-desc {
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            line-height: 1.7;
-        }
-
-        .card-tag {
-            display: inline-block;
-            margin-top: 1.5rem;
-            padding: 0.3rem 0.6rem;
-            border: 1px solid rgba(67, 97, 238, 0.3);
-            color: var(--accent-secondary);
-            font-family: 'Space Mono', monospace;
-            font-size: 0.7rem;
-            font-weight: 700;
+        .p-content h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
             letter-spacing: 1px;
-            text-transform: uppercase;
         }
 
-        .cta {
-            max-width: 700px;
-            margin: 0 auto 5rem;
-            text-align: center;
-            padding: 4rem;
-            background: radial-gradient(circle at center, rgba(0, 255, 163, 0.03) 0%, rgba(5, 11, 14, 0.9) 70%);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            position: relative;
-            box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+        .p-content p {
+            font-size: 1rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-weight: 300;
         }
 
-        /* 装饰性角标 */
-        .cta::after {
-            content: 'SALE';
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            font-family: 'Space Mono';
-            font-size: 0.7rem;
-            color: var(--accent-primary);
-            border: 1px solid var(--accent-primary);
-            padding: 2px 8px;
-            border-radius: 10px;
-        }
-
-        .price-label {
-            font-family: 'Space Mono', monospace;
-            color: var(--accent-secondary);
-            font-size: 0.9rem;
-            letter-spacing: 3px;
-            margin-bottom: 1rem;
-            text-transform: uppercase;
+        /* 极简收购模块 */
+        .acquisition-module {
+            width: 100%;
+            background: var(--bg-surface);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 2px;
+            padding: 4rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
         }
 
         .price {
-            font-family: 'Rajdhani', sans-serif;
-            font-size: clamp(3rem, 6vw, 4.5rem);
-            font-weight: 700;
-            margin: 0.5rem 0 1rem;
-            color: white;
-            text-shadow: 0 0 20px rgba(0, 255, 163, 0.2);
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 0.5rem;
         }
 
-        .price-sub {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-            margin-bottom: 2.5rem;
-        }
-        
-        .price-sub strong {
-            color: var(--text-primary);
-        }
-
-        .financing-badge {
-            display: inline-block;
-            background: rgba(67, 97, 238, 0.1);
-            color: var(--accent-secondary);
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-top: 0.5rem;
+        .financing {
+            font-size: 0.95rem;
+            color: var(--cyan-accent);
+            margin-bottom: 3rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
         }
 
         .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--accent-primary);
-            color: #000;
-            font-family: 'Rajdhani', sans-serif;
-            font-weight: 700;
-            font-size: 1.2rem;
-            padding: 1.2rem 3.5rem;
+            display: inline-block;
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 1.2rem 4rem;
             text-decoration: none;
-            clip-path: polygon(10% 0, 100% 0, 100% 70%, 90% 100%, 0 100%, 0 30%); /* 赛博朋克风格按钮形状 */
             text-transform: uppercase;
             letter-spacing: 2px;
+            border-radius: 2px;
             transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            position: relative;
-            overflow: hidden;
         }
-        
+
         .btn:hover {
-            background: #fff;
-            transform: scale(1.02);
-            box-shadow: 0 0 30px rgba(0, 255, 163, 0.4);
+            background: var(--cyan-accent);
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+            transform: translateY(-2px);
         }
 
         .contact {
             margin-top: 2rem;
-            color: var(--text-secondary);
+            color: var(--text-muted);
             font-size: 0.9rem;
             cursor: pointer;
             transition: color 0.3s;
-            font-family: 'Space Mono', monospace;
+            border-bottom: 1px dashed var(--text-muted);
+            padding-bottom: 2px;
         }
 
         .contact:hover {
-            color: var(--accent-primary);
+            color: #fff;
+            border-bottom-color: #fff;
         }
 
+        /* 全新免责声明 */
         .disclaimer {
             text-align: center;
-            font-size: 0.75rem;
-            color: #475569;
+            font-size: 0.8rem;
+            color: #555;
             padding: 3rem 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.03);
             line-height: 1.6;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: #475569;
-            font-size: 0.75rem;
-            font-family: 'Space Mono', monospace;
+            max-width: 800px;
+            margin: 4rem auto 0;
+            font-weight: 300;
         }
 
         @media (max-width: 768px) {
-            .logo { font-size: 3rem; }
-            .grid { grid-template-columns: 1fr; }
-            .cta { padding: 2.5rem 1.5rem; }
-            .btn { width: 100%; }
+            .container { padding: 6rem 1.5rem 2rem; }
+            .principle-row { flex-direction: column; }
+            .p-number { margin-bottom: 1rem; width: 100%; }
+            .acquisition-module { padding: 3rem 1.5rem; }
+            .price { font-size: 2.8rem; }
         }
     </style>
 </head>
 <body>
 
     <div id="particles-js"></div>
+    <div class="ambient-glow"></div>
 
     <div class="container">
-        <header>
-            <div class="logo">TERAFABS.COM</div>
-            <div class="tagline">Trillion-Scale Manufacturing · Algorithmic Production</div>
-        </header>
-
-        <div class="thesis">
-            "The future of manufacturing is not physical—it is computational. <span class="thesis-highlight">TeraFabs.com</span> is the definitive domain for the infrastructure layer of the AI industrial revolution. Where code meets production at tera-scale."
+        <!-- 头部品牌 -->
+        <div class="hero-subtitle">Premium Infrastructure Asset</div>
+        <h1 class="domain-name">TERAFABS.COM</h1>
+        
+        <!-- 全新立意文案：认知流水线 -->
+        <div class="manifesto">
+            We are witnessing the transition from physical supply chains to <strong>cognitive assembly lines</strong>. TeraFabs is the ultimate namespace for platforms synthesizing massive data, training trillion-parameter models, and forging the architecture of machine intelligence.
         </div>
 
-        <div class="grid">
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Algorithmic Factories</div>
-                <div class="card-desc">The central naming standard for fully autonomous, AI-driven production facilities and digital fabrication hubs.</div>
-                <div class="card-tag">Sector: Smart Manufacturing</div>
+        <!-- 核心理念列表 (替代原本的 6 个工业风卡片) -->
+        <div class="core-principles">
+            <div class="principle-row">
+                <div class="p-number">01</div>
+                <div class="p-content">
+                    <h3>The Digital Foundry</h3>
+                    <p>Moving beyond physical atoms to generate high-fidelity digital realities. The standard naming convention for AI model fabrication and synthetic data generation.</p>
+                </div>
             </div>
-
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Distributed Systems</div>
-                <div class="card-desc">For platforms managing decentralized production nodes across global supply chains with trillion-point precision.</div>
-                <div class="card-tag">Tech: IoT & Edge AI</div>
+            <div class="principle-row">
+                <div class="p-number">02</div>
+                <div class="p-content">
+                    <h3>Neural Orchestration</h3>
+                    <p>The definitive brand for the operating systems governing decentralized agent swarms and algorithmic workflows without human intervention.</p>
+                </div>
             </div>
-
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Silicon & Compute</div>
-                <div class="card-desc">An ideal brand for next-generation semiconductor foundries or AI-chipset architectural firms ("Fabs").</div>
-                <div class="card-tag">Market: Chip Fabrication</div>
-            </div>
-
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Generative Design</div>
-                <div class="card-desc">Where AI creates the blueprints. The home for software that fabricates reality from data streams.</div>
-                <div class="card-tag">Trend: GenAI for CAD</div>
-            </div>
-
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Infrastructure Scale</div>
-                <div class="card-desc">The prefix "Tera" implies massive capacity. Perfect for cloud manufacturing platforms handling petabytes of schematics.</div>
-                <div class="card-tag">Scale: Enterprise</div>
-            </div>
-
-            <div class="card">
-                <div class="card-title"><span class="card-icon">◈</span> Neural Logistics</div>
-                <div class="card-desc">Orchestrating the movement of atoms with the speed of bits. A domain for the logistics network of the future.</div>
-                <div class="card-tag">Field: Supply Chain AI</div>
+            <div class="principle-row">
+                <div class="p-number">03</div>
+                <div class="p-content">
+                    <h3>Infinite Scalability</h3>
+                    <p>Designed for the "Tera" era. A monolithic digital identity for enterprise-grade infrastructure capable of housing tomorrow's AGI architectures.</p>
+                </div>
             </div>
         </div>
 
-        <div class="cta">
-            <div class="price-label">Available for Immediate Acquisition</div>
-            <div class="price">$21,000 USD</div>
+        <!-- 极简收购模块 -->
+        <div class="acquisition-module">
+            <div class="price">$42,000 USD</div>
+            <div class="financing">12-Month Financing Available</div>
             
-            <div class="price-sub">
-                Includes premium domain asset <strong>TeraFabs.com</strong><br>
-                <span class="financing-badge">12-Month Financing Available</span>
-            </div>
-
-            <!-- 购买链接已更新，并设置为新窗口打开 -->
-            <a href="https://www.spaceship.com/s/buy/terafabs.com/WQCsaUryZd2ZP5iA" target="_blank" class="btn">
-                Secure Domain Now
+            <a href="https://www.spaceship.com/s/buy/terafabs.com/XJ8WNF01znaMc1jm" target="_blank" class="btn">
+                Acquire Asset
             </a>
-
+            
             <div class="contact" onclick="copyEmail()">
-                Inquiries: joshua369x@gmail.com
+                Inquiries: ltzwin2021@gmail.com
             </div>
         </div>
 
+        <!-- 重新表达的免责声明 -->
         <div class="disclaimer">
-            <strong>DISCLAIMER:</strong> TeraFabs.com is a premium domain asset intended for digital platforms, AI manufacturing systems, and computational architecture. It is NOT affiliated with any existing semiconductor fabrication plants or trademark holders in specific physical jurisdictions. Buyers are responsible for their own trademark clearance and brand usage.
+            LEGAL DISCLAIMER: terafabs.com operates as an independent, premium domain property explicitly curated for artificial intelligence ecosystems and computational architectures. It maintains absolutely no corporate affiliation, connection, or sponsorship with Terabase Energy, Inc.
         </div>
     </div>
 
-    <footer>
-        <p>© 2026 PREMIUM DIGITAL ASSET | TERAFABS.COM</p>
-    </footer>
-
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            // 粒子效果配置：调整为绿色/蓝色/科技感
+            // 粒子效果：调整为极其缓慢、连接的神经元网络风格 (纯白与极细的线条)
             particlesJS('particles-js', {
                 particles: {
-                    number: { value: 80, density: { enable: true, value_area: 800 } },
-                    color: { value: ['#00ffa3', '#4361ee'] }, /* 翠绿与靛蓝粒子 */
+                    number: { value: 60, density: { enable: true, value_area: 1000 } },
+                    color: { value: '#ffffff' },
                     shape: { type: 'circle' },
-                    opacity: { value: 0.5, random: true },
-                    size: { value: 3, random: true },
+                    opacity: { value: 0.2, random: false },
+                    size: { value: 2, random: true },
                     line_linked: {
                         enable: true,
-                        distance: 150,
-                        color: '#4361ee',
-                        opacity: 0.15,
+                        distance: 200,
+                        color: '#ffffff',
+                        opacity: 0.05,
                         width: 1
                     },
                     move: {
                         enable: true,
-                        speed: 1.5,
+                        speed: 0.8, /* 极慢的移动速度，显得更高端 */
                         direction: 'none',
                         random: true,
                         straight: false,
@@ -446,27 +339,27 @@
                     detect_on: 'canvas',
                     events: {
                         onhover: { enable: true, mode: 'grab' },
-                        onclick: { enable: true, mode: 'push' },
+                        onclick: { enable: false },
                         resize: true
                     },
                     modes: {
-                        grab: { distance: 180, line_linked: { opacity: 0.4 } },
-                        push: { particles_nb: 4 }
+                        grab: { distance: 250, line_linked: { opacity: 0.15 } }
                     }
                 },
                 retina_detect: true
             });
         });
 
+        // 复制邮箱功能更新
         function copyEmail() {
-            navigator.clipboard.writeText('joshua369x@gmail.com').then(function() {
+            navigator.clipboard.writeText('ltzwin2021@gmail.com').then(function() {
                 const btn = document.querySelector('.contact');
                 const originalText = btn.textContent;
-                btn.textContent = '>> Email Copied to Clipboard <<';
-                btn.style.color = '#00ffa3';
+                btn.textContent = 'Email Copied to Clipboard';
+                btn.style.color = '#ffffff';
                 setTimeout(function() {
                     btn.textContent = originalText;
-                    btn.style.color = '';
+                    btn.style.color = 'var(--text-muted)';
                 }, 2000);
             });
         }
